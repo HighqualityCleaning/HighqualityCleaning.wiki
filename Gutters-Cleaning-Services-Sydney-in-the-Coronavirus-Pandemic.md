@@ -1,6 +1,6 @@
 Coronavirus (COVID-19) is a major issue threatening humans, but there are other normal issues you have to deal with. There could be a heavy storm of a downpour of hailstones, which means your home, could be overflowed if the canals and downpipes are blocked. We at, High Quality Cleaning suggesting that you don't put off taking care of your gushing blockages any more but instead get the [Gutters Cleaning Services Sydney](https://highqualitycleaning.com.au/choosing-the-right-commercial-gutters-cleaning-services-sydney/). Autumn fall is about to hit that can lead to the blockage of the roof gutters that can worsen the problem in the future.
 
-https://1.bp.blogspot.com/-0yrF--3hABk/XnhqdPszPoI/AAAAAAAAAGM/qSgZcKswsS0L2H2KGbVLInQljUVk5c_WwCLcBGAsYHQ/s1600/cleaning%2BSydney.jpg
+![](https://1.bp.blogspot.com/-0yrF--3hABk/XnhqdPszPoI/AAAAAAAAAGM/qSgZcKswsS0L2H2KGbVLInQljUVk5c_WwCLcBGAsYHQ/s1600/cleaning%2BSydney.jpg)
 
 <b>Window Cleaning</b>
 
