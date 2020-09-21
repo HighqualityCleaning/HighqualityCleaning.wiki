@@ -1,4 +1,4 @@
-Certain factors go in day to day running of a business, to keep the cogs turning and continue the workflow. But some factors remain unnoticed and when they aren’t kept up, can affect the look and mood of your business. Keeping your workplace in best condition is a hectic task and one way to contribute to this is to get your {**window cleaning Sydney**}(https://highqualitycleaning.com.au/5-interesting-secrets-about-high-rise-window-cleaning-sydney/) to reap the following benefits:
+Certain factors go in day to day running of a business, to keep the cogs turning and continue the workflow. But some factors remain unnoticed and when they aren’t kept up, can affect the look and mood of your business. Keeping your workplace in best condition is a hectic task and one way to contribute to this is to get your [**window cleaning Sydney**](https://highqualitycleaning.com.au/5-interesting-secrets-about-high-rise-window-cleaning-sydney/) to reap the following benefits:
 ![](https://cdn.shortpixel.ai/client/q_glossy,ret_img/https://highqualitycleaning.com.au/wp-content/uploads/2020/06/high-rise-window-cleaning-Sydney.jpg)
 
 <b>To aid moral</b>
