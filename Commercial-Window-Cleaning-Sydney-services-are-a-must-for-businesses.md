@@ -4,11 +4,11 @@ While window cleaning is a great way to enhance your business's exterior, it is 
 
 **Reasons why you require Commercial Window Cleaning Sydney**
 
-* • The first thing customers and visitors see when they arrive is the exterior of the property. If the front windows are covered in grime, particularly a retail facade window with a stock presentation, the first impression is negative which can directly affect deals. 
+* The first thing customers and visitors see when they arrive is the exterior of the property. If the front windows are covered in grime, particularly a retail facade window with a stock presentation, the first impression is negative which can directly affect deals. 
 
-* • Clean windows allow natural light to flow inside, upgrading the look and feel of the space. Fluorescent lighting can make retail space seem cold and fake. Permitting more normal light into space creates a balance and enhances the overall atmosphere. 
+* Clean windows allow natural light to flow inside, upgrading the look and feel of the space. Fluorescent lighting can make retail space seem cold and fake. Permitting more normal light into space creates a balance and enhances the overall atmosphere. 
 
-* • If you overlook window cleaning for your business, it can lessen the normal life expectancy of the windows. Standard, proficient window cleaning helps eliminate dirt, overspray, salt, and different particulates from the glass. If not eliminated, the glass can etch. Over time, etching leads to spidery breaks and breakage.
+* If you overlook window cleaning for your business, it can lessen the normal life expectancy of the windows. Standard, proficient window cleaning helps eliminate dirt, overspray, salt, and different particulates from the glass. If not eliminated, the glass can etch. Over time, etching leads to spidery breaks and breakage.
 
 **#1 cleaner to hire for your cleaning needs**
 
