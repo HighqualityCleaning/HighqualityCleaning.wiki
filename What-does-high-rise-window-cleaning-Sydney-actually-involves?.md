@@ -12,6 +12,6 @@ It is more than obvious that high rise window cleaning Sydney, unlike cleaning t
 
 **Hire high rise window cleaning professionals**
 
-Window cleaning is not an easy task. It is one of the most dangerous jobs in the world, despite all the safety measures, it ultimately can come down to having a cool-head as you hang hundreds of meters above the ground to make the building look amazing in the sunshine. All good reasons why you should leave the high rise window cleaning task to experts, Contact High Quality cleaning experts today and get cleaning quote now!!!
+Window cleaning is not an easy task. It is one of the most dangerous jobs in the world, despite all the safety measures, it ultimately can come down to having a cool-head as you hang hundreds of meters above the ground to make the building look amazing in the sunshine. All good reasons why you should leave the high rise window cleaning task to experts, Contact [High Quality cleaning](https://highqualitycleaning.com.au/what-is-the-cost-of-high-rise-window-cleaning-sydney-services/) experts today and get cleaning quote now!!!
 
 We are available 24/7 to assist you with satisfactory cleaning services across Sydney!!! 
