@@ -1,6 +1,8 @@
 Many [north shore cleaning services](https://highqualitycleaning.com.au/how-commercial-north-shore-cleaning-services-can-benefit-your-business/) claim that they are the best in Sydney, Australia. From a customer’s perspective, how can you trust their claims?
 Claiming to be the best in commercial cleaning is just a word. You need to bank on strong validation to prove to yourself that you are the best. 
 
+![](https://highqualitycleaning.com.au/wp-content/uploads/2020/04/North-Shore-cleaning-services-1.jpg)
+
 **Have You Heard of High Quality Cleaning Maintenance Service?**
 
 If you are looking for north shore cleaning services that are reliable and also value your money then hire High Quality Cleaning. They have the most amazing cleaners. The cleaners have years of experience and ensure you get the best. 
@@ -11,11 +13,11 @@ Why? because the High-Quality Cleaning company was owned and managed by the same
 
 High Quality never runs out of solution & can handle every cleaning hiccup that you may come across. You can trust our whole cleaning regimen to these peeps, and you will never regret hiring us. Top 5 reasons to choose High Quality Cleaning as your cleaning partner are as follows:
 
-•	Fair Cleaning Quote
-•	Trustworthy Cleaners
-•	Low Turnover Rates
-•	Intensive Training
-•	Strong Customer Support
+* Fair Cleaning Quote
+* Trustworthy Cleaners
+* Low Turnover Rates
+* Intensive Training
+* Strong Customer Support
 
 **High Quality Cleaning services to help you** 
 
